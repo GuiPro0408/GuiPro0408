@@ -1,22 +1,45 @@
-<h1 align="center">Hi 👋, I'm Guillaume Juste</h1>
-<h3 align="center">A passionate Junior Full-Stack developer from Mauritius</h3>
+# Hello, I'm Guillaume.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=guipro0408&label=Profile%20views&color=0e75b6&style=flat" alt="guipro0408" /> </p>
+[Français](README.fr.md)
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=guipro0408" alt="guipro0408" /></a> </p>
+I'm a full-stack web developer in Mauritius. I design your site or your tool, build it, put it online and look after it. You always talk to the person who writes the code.
 
-- 🌱 I’m currently learning **ReactJs**
+<a href="https://guillaumejuste.com/"><img src="assets/portfolio.png" alt="The home page of my portfolio: “Your idea becomes a website”, next to a hand-drawn sketch of an online shop"></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/guillaume (damien) juste" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="guillaume (damien) juste" height="30" width="40" /></a>
-</p>
+**[Visit my portfolio: guillaumejuste.com](https://guillaumejuste.com/)**<br>
+The story behind each project, what I can build for you, and how to reach me.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://rubyonrails.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+**[Tell me about your project](https://guillaumejuste.com/contact)** · [LinkedIn](https://www.linkedin.com/in/guillaume-juste-developer)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=guipro0408&show_icons=true&locale=en&layout=compact" alt="guipro0408" /></p>
+## Made for real businesses
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=guipro0408&show_icons=true&locale=en" alt="guipro0408" /></p>
+- **[Adrianna Frederic](https://guillaumejuste.com/projects/adrianna-frederic)**: a model's portfolio she keeps up to date herself, down to the comp card the site makes for her as a PDF. *Next.js, Supabase*
+- **[FiberWave Boatworks](https://guillaumejuste.com/projects/fiberwave-boatworks)**: a fibreglass workshop's boats and pools, before and after, in a gallery the team can fill without touching any code. *Next.js, Neon, Cloudinary*
+- **[Innovative Landscape Concept](https://guillaumejuste.com/projects/innovative-landscape-concept)**: a clear, simple site for a landscaping company. *HTML, CSS, JavaScript*
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=guipro0408&" alt="guipro0408" /></p>
+## Code you can read here
+
+Personal projects. The businesses shown in the screenshots are invented.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/GuiPro0408/karne"><img src="https://raw.githubusercontent.com/GuiPro0408/karne/main/docs/portfolio/telephones.png" alt="Karne on three phones: the home screen, a quote being written, and an invoice"></a>
+<h3><a href="https://github.com/GuiPro0408/karne">Karne</a></h3>
+<p>Quotes and invoices for Mauritian tradespeople, on a phone, with no account and no connection. The data stays on the device, and every amount is counted in whole cents.</p>
+<p><em>React, TypeScript, IndexedDB</em></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/GuiPro0408/commande-whatsapp"><img src="https://raw.githubusercontent.com/GuiPro0408/commande-whatsapp/main/docs/portfolio/telephones.png" alt="The ordering page on three phones: the menu, the cart, and the message ready to send"></a>
+<h3><a href="https://github.com/GuiPro0408/commande-whatsapp">WhatsApp ordering page</a></h3>
+<p>Customers pick from the menu, the page writes the order, and they send it themselves on WhatsApp. The server works out every price and keeps no customer data.</p>
+<p><em>Laravel, Inertia, React, TypeScript, PostgreSQL</em></p>
+</td>
+</tr>
+</table>
+
+**[Auto-Analyst](https://github.com/GuiPro0408/auto_analyst)**: a research assistant that plans its searches, reads the web, and answers with its sources. *Python, LangGraph*
+
+## What I work with
+
+Mostly Laravel, PHP, React, TypeScript, Inertia, PostgreSQL, Next.js and Tailwind.
