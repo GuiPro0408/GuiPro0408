@@ -19,7 +19,7 @@ L'histoire de chaque projet, ce que je peux construire pour vous et comment me j
 
 ## Du code à lire ici
 
-Des projets personnels. Les commerces visibles sur les captures sont inventés.
+Des projets personnels. Les entreprises visibles sur les captures sont inventées.
 
 <table>
 <tr>
@@ -34,6 +34,17 @@ Des projets personnels. Les commerces visibles sur les captures sont inventés.
 <h3><a href="https://github.com/GuiPro0408/commande-whatsapp/blob/main/README.fr.md">Commande par WhatsApp</a></h3>
 <p>Le client choisit dans le menu, la page écrit la commande, et il l'envoie lui-même sur WhatsApp. Le serveur calcule tous les prix et ne garde aucune donnée client.</p>
 <p><em>Laravel, Inertia, React, TypeScript, PostgreSQL</em></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/GuiPro0408/kat-lafnet/blob/main/README.fr.md"><img src="https://raw.githubusercontent.com/GuiPro0408/kat-lafnet/main/docs/portfolio/house.png" alt="La façade de Kat Lafnet : un toit de tôle peinte et quatre fenêtres, aux volets ouverts, fermés ou entrouverts"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/GuiPro0408/kat-lafnet/blob/main/README.fr.md">Kat Lafnet</a></h3>
+<p>Le site d'une pension où une fenêtre ouverte est une chambre libre. On choisit ses nuits, les volets s'ouvrent sur les chambres libres, et la demande part par WhatsApp, déjà écrite.</p>
+<p><em>React, TypeScript, SVG</em></p>
+<p><a href="https://kat-lafnet.guillaumejuste.com/fr/">Essayer la démo</a></p>
 </td>
 </tr>
 </table>

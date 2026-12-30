@@ -36,6 +36,17 @@ Personal projects. The businesses shown in the screenshots are invented.
 <p><em>Laravel, Inertia, React, TypeScript, PostgreSQL</em></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/GuiPro0408/kat-lafnet"><img src="https://raw.githubusercontent.com/GuiPro0408/kat-lafnet/main/docs/portfolio/house.png" alt="The front of Kat Lafnet: a painted iron roof and four windows, with their shutters open, closed or half open"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/GuiPro0408/kat-lafnet">Kat Lafnet</a></h3>
+<p>A guest house site where an open window is a free room. Visitors choose their nights, the shutters open on the free rooms, and the request leaves by WhatsApp, already written.</p>
+<p><em>React, TypeScript, SVG</em></p>
+<p><a href="https://kat-lafnet.guillaumejuste.com">Try the demo</a></p>
+</td>
+</tr>
 </table>
 
 **[Auto-Analyst](https://github.com/GuiPro0408/auto_analyst)**: a research assistant that plans its searches, reads the web, and answers with its sources. *Python, LangGraph*
