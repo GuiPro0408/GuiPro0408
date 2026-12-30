@@ -47,6 +47,17 @@ Des projets personnels. Les entreprises visibles sur les captures sont inventée
 <p><a href="https://kat-lafnet.guillaumejuste.com/fr/">Essayer la démo</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/GuiPro0408/laboutik/blob/main/README.fr.md"><img src="https://raw.githubusercontent.com/GuiPro0408/laboutik/main/docs/portfolio/shop-fr.png" alt="Laboutik sur un ordinateur : les nouilles en grand, et la liste des produits, chacun avec son code-barres plus ou moins effacé"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/GuiPro0408/laboutik/blob/main/README.fr.md">Laboutik</a></h3>
+<p>Le stock, la caisse et le bilan d'une petite boutique, où le code-barres d'un produit s'efface à mesure qu'il se vend. La caméra lit les produits, et la commande de chaque fournisseur part par WhatsApp, déjà écrite.</p>
+<p><em>React, TypeScript, ZXing</em></p>
+<p><a href="https://laboutik.guillaumejuste.com/fr/">Essayer la démo</a></p>
+</td>
+</tr>
 </table>
 
 **[Auto-Analyst](https://github.com/GuiPro0408/auto_analyst)** : un assistant de recherche qui prépare ses requêtes, lit le web et répond avec ses sources. *Python, LangGraph*

@@ -47,6 +47,17 @@ Personal projects. The businesses shown in the screenshots are invented.
 <p><a href="https://kat-lafnet.guillaumejuste.com">Try the demo</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/GuiPro0408/laboutik"><img src="https://raw.githubusercontent.com/GuiPro0408/laboutik/main/docs/portfolio/shop-en.png" alt="Laboutik on a computer: the noodles up close, and the list of products, each with its barcode more or less faded"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/GuiPro0408/laboutik">Laboutik</a></h3>
+<p>The stock, the till and the report of a small shop, where the barcode of a product fades as it sells. The camera reads the products, and the order for each supplier leaves by WhatsApp, already written.</p>
+<p><em>React, TypeScript, ZXing</em></p>
+<p><a href="https://laboutik.guillaumejuste.com">Try the demo</a></p>
+</td>
+</tr>
 </table>
 
 **[Auto-Analyst](https://github.com/GuiPro0408/auto_analyst)**: a research assistant that plans its searches, reads the web, and answers with its sources. *Python, LangGraph*
